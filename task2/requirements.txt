@@ -1,0 +1,8 @@
+# PyTorch is already installed in the recommended `learning` environment
+# (torch 2.5.0+cu118). Install it separately from the official selector if needed.
+numpy
+pillow
+matplotlib
+opencv-python
+tqdm
+scikit-learn
